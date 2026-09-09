@@ -28,7 +28,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Frontend Mentor solution URL](https://github.com/okedo01/products)
-- Live Site URL: [Add your live site URL here](https://your-live-site-url.com)
+- Live Site URL: [Live site URL](https://product-listing-with-cart-okedo01.netlify.app/)
 
 ## My process
 
