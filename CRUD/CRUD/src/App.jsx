@@ -34,9 +34,11 @@ const App = () => {
     setEmail("");
     setCourse("");
 
-    setStudents((prevStud) => [
-      ...prevStud, newStudent
-    ]);
+    // setStudents((prevStud) => [
+    //   ...prevStud, newStudent
+    // ]);
+
+    setStudents([...students, newStudent])
   }
 
   return (
