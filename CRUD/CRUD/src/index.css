@@ -1,0 +1,13 @@
+form {
+    padding-top: 20px;
+}
+
+.student {
+    background-color: gray;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: black;
+    padding: 10px;
+    border-bottom: 1px solid black;
+}
