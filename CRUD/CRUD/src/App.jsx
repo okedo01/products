@@ -83,9 +83,9 @@ const App = () => {
         )))}
       </div>
       <form onSubmit={editedId === null ? addStudent : updateStudent}>
-        <input type="text" value={name} onChange={(e) => setEditedName(e.target.value)} placeholder="Enter your name" />
-        <input type='email' value={email} onChange={(e) => setEditedEmail(e.target.value)} placeholder="Enter your email" />
-        <input type='text' value={course} onChange={(e) => setEditedCourse(e.target.value)} placeholder="Enter your course" />
+        <input type="text" value={editedId === null ? name : editedName} onChange={(e) => editedId === null ? setName(e.target.value) : setEditedName(e.target.value) } placeholder="Enter your name" />
+        <input type='email' value={editedId === null ? email : editedEmail} onChange={(e) => editedId === null ? setEmail(e.target.value) : setEditedEmail(e.target.value)} placeholder="Enter your email" />
+        <input type='text' value={editedId === null ? course : editedCourse} onChange={(e) => editedId === null ? setCourse(e.target.value) : setEditedCourse(e.target.value)} placeholder="Enter your course" />
         <button type="submit">{editedId === null ? "Add Student" : "Edit Student"}</button>
       </form>
     </>
